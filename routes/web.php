@@ -47,3 +47,5 @@ Route::middleware('auth')->group(function () {
         ->whereNumber('penerbit')
         ->name('penerbit.show');
 });
+
+Route::get('/api/Fasilitas', function () { return \App\Models\Fasilitas::all(); });
